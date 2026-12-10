@@ -3,28 +3,28 @@
   "_scheme": 2,
   "urls": {
     "/": {
-      "sig": "4a41df2b7ee4573b3b042ded3199dccc",
-      "lastmod": "2026-12-09"
+      "sig": "bb440808f2ba1f920999a155e0b5ad74",
+      "lastmod": "2026-12-10"
     },
     "/badge": {
       "sig": "6f2772ee83ec22785d7a7cc8db8a7362",
       "lastmod": "2026-09-04"
     },
     "/categories": {
-      "sig": "0564438d2b1c4a1d33f6f565a8dc4007",
-      "lastmod": "2026-12-09"
+      "sig": "e9e9ac701dfe117b075d9c0638aa42d1",
+      "lastmod": "2026-12-10"
     },
     "/categories/agent-memory": {
-      "sig": "09f60622532961501010323f64c47499",
-      "lastmod": "2026-12-08"
+      "sig": "3cfffff845aa0c00af6c78c702832bec",
+      "lastmod": "2026-12-10"
     },
     "/categories/ai-agents": {
-      "sig": "b8fe60e895acd8a6f9a541f6f2d1addd",
-      "lastmod": "2026-12-08"
+      "sig": "bb5a17826bdb28d0b7954a5c8448c21e",
+      "lastmod": "2026-12-10"
     },
     "/categories/ai-coding": {
-      "sig": "a220f0522e4ec6d8882d0a8be5889fa8",
-      "lastmod": "2026-12-09"
+      "sig": "5339b6c5f5c10c75fa54bb417542ebe7",
+      "lastmod": "2026-12-10"
     },
     "/categories/ai-media": {
       "sig": "c2832bbeba51dfc8b494ac452447559c",
@@ -35,24 +35,24 @@
       "lastmod": "2026-12-07"
     },
     "/categories/browser-automation": {
-      "sig": "9c2e35d83c7fae09598482ff5f1135c3",
-      "lastmod": "2026-12-09"
+      "sig": "b640f433632fd4ad96887cc9ff8c17a9",
+      "lastmod": "2026-12-10"
     },
     "/categories/cloud-devops": {
-      "sig": "9d8b123f39a09d9848cf1a58ec41e28b",
-      "lastmod": "2026-12-09"
+      "sig": "974071b43f79d6b1afae2b8e9e634e10",
+      "lastmod": "2026-12-10"
     },
     "/categories/communication": {
       "sig": "173fe856e3eb6403491f410bc446db9c",
       "lastmod": "2026-12-09"
     },
     "/categories/databases": {
-      "sig": "d63bc565f8bcb82e453c161ef883740f",
-      "lastmod": "2026-12-09"
+      "sig": "271348d3d3a6496bdca7af0e2c690167",
+      "lastmod": "2026-12-10"
     },
     "/categories/design-tools": {
-      "sig": "9d9171ff8fac595150cf5eaced55c972",
-      "lastmod": "2026-12-09"
+      "sig": "03b4bf38934cc468f31d2c634f9ae8e6",
+      "lastmod": "2026-12-10"
     },
     "/categories/desktop-automation": {
       "sig": "ecd73d53a6bc4a03497869722a03da10",
@@ -75,56 +75,56 @@
       "lastmod": "2026-12-09"
     },
     "/categories/iot-hardware": {
-      "sig": "79a7cd8233ed0798c5d17190d602060d",
-      "lastmod": "2026-12-02"
+      "sig": "1aea24749ab608a8f1331e5585b463b5",
+      "lastmod": "2026-12-10"
     },
     "/categories/mcp-infrastructure": {
-      "sig": "58fc858309a309eb61cd8c13354bb73f",
-      "lastmod": "2026-12-06"
+      "sig": "7ddb60ef2b3077419447747cfb974bcc",
+      "lastmod": "2026-12-10"
     },
     "/categories/monitoring": {
-      "sig": "3b46451f86d1c7cb536810988c02dce7",
-      "lastmod": "2026-12-07"
+      "sig": "05c220f7672cae25af7fa7b968de551c",
+      "lastmod": "2026-12-10"
     },
     "/categories/productivity": {
       "sig": "93febd43a0e3f7d3bcc0b2d83c1fe522",
       "lastmod": "2026-12-07"
     },
     "/categories/search": {
-      "sig": "25f6985aa3fd61b85997301889d4859f",
-      "lastmod": "2026-12-09"
+      "sig": "8bb16f842e4e4d8a659f38f2d0fc3e9a",
+      "lastmod": "2026-12-10"
     },
     "/categories/security": {
-      "sig": "cc693b7bc4aa8f95a54ae37a43f83923",
-      "lastmod": "2026-12-09"
+      "sig": "0b9a272ce1e12c614f7f27e82f94cb15",
+      "lastmod": "2026-12-10"
     },
     "/categories/social-media": {
       "sig": "41b909f78e46ac8aa9f6482076bee2df",
       "lastmod": "2026-12-05"
     },
     "/categories/storage": {
-      "sig": "cf2934ab9d432264834f97856b7528c2",
-      "lastmod": "2026-12-06"
+      "sig": "c688b575d3655ad0ef8e4606f9eb82b8",
+      "lastmod": "2026-12-10"
     },
     "/data": {
-      "sig": "321b6e7707f7dcd56c9b4c93d2bb95ee",
-      "lastmod": "2026-12-09"
+      "sig": "4918080cda60d9c4d558084b669f7d23",
+      "lastmod": "2026-12-10"
     },
     "/data/mcp_servers.csv": {
-      "sig": "ac98e85c3818ff7e7afb991a52a50bf2",
-      "lastmod": "2026-12-09"
+      "sig": "2ea8720d8e296a21a7e5293aa683e583",
+      "lastmod": "2026-12-10"
     },
     "/data/mcp_servers.json": {
-      "sig": "1513c50ecf513105dab045e853e0a03f",
-      "lastmod": "2026-12-09"
+      "sig": "03168653e1d8091024e91029aa2a98bb",
+      "lastmod": "2026-12-10"
     },
     "/licensing": {
       "sig": "2c61fa4437a29eed2ee02d9255716a9b",
       "lastmod": "2026-08-20"
     },
     "/servers/0sec-labs--0security": {
-      "sig": "96c4059eaa3fd6fcbd5f3585328f10bf",
-      "lastmod": "2026-12-09"
+      "sig": "7410d573753ad6b81f3ecc6fa27c39eb",
+      "lastmod": "2026-12-10"
     },
     "/servers/0x4m4--hexstrike-ai": {
       "sig": "3ac17c53b0d220ecae02da3af3020177",
@@ -1483,8 +1483,8 @@
       "lastmod": "2026-11-26"
     },
     "/servers/ccfos--huatuo": {
-      "sig": "d93496e37f2a298b735a8b9acc843d91",
-      "lastmod": "2026-11-30"
+      "sig": "0b315fccfa69cdccc7d1b31fe73b9fcc",
+      "lastmod": "2026-12-10"
     },
     "/servers/ccfos--nightingale": {
       "sig": "23e12f7a8ff315d45fda633605c9cb85",
@@ -1695,8 +1695,8 @@
       "lastmod": "2026-11-26"
     },
     "/servers/cocoindex-io--cocoindex-code": {
-      "sig": "58b8e865dced499b6097d24087a030e1",
-      "lastmod": "2026-11-26"
+      "sig": "b495bb791ef143fda969bb091e78db9c",
+      "lastmod": "2026-12-10"
     },
     "/servers/coddingtonbear--obsidian-local-rest-api": {
       "sig": "e24f3c24aa47a54b6b22b2d9e1e28ebb",
@@ -1723,8 +1723,8 @@
       "lastmod": "2026-11-29"
     },
     "/servers/codegraphcontext--codegraphcontext": {
-      "sig": "765ab60b8a24a67dd7f31632e03186d3",
-      "lastmod": "2026-11-26"
+      "sig": "421775c335dcbc48a92a0866f887bf86",
+      "lastmod": "2026-12-10"
     },
     "/servers/codeofaxel--kiln": {
       "sig": "ea70406a6c18e48b8978b6a2b1ee79aa",
@@ -2059,8 +2059,8 @@
       "lastmod": "2026-11-26"
     },
     "/servers/dansugc--reverse-engineer-marketing": {
-      "sig": "d42486cf6881935fb66db3f3e7c6785d",
-      "lastmod": "2026-11-26"
+      "sig": "4127965a1734bb5ba58a7a796bbfac75",
+      "lastmod": "2026-12-10"
     },
     "/servers/daobataotie--cad-mcp": {
       "sig": "99563abc3f521d4bcf3b384f43adc342",
@@ -2254,6 +2254,10 @@
       "sig": "c23dcd0443ad1a0d47028efeef5da4ee",
       "lastmod": "2026-11-26"
     },
+    "/servers/dicseek--gemlatch": {
+      "sig": "6f1788ef17e497c40db186e5798c38e2",
+      "lastmod": "2026-12-10"
+    },
     "/servers/didilili--ai-agents-from-zero": {
       "sig": "4046f586e9f49aa8e66b96391bb339e7",
       "lastmod": "2026-11-26"
@@ -2269,6 +2273,10 @@
     "/servers/diivi--aseprite-mcp": {
       "sig": "7f7e72cf7acde093ad51bd2733e5502f",
       "lastmod": "2026-11-26"
+    },
+    "/servers/dimensionalos--dimos": {
+      "sig": "23e1477517785bcef93565db09af3259",
+      "lastmod": "2026-12-10"
     },
     "/servers/dineug--erd-editor": {
       "sig": "99421571426e0dc89f54ea30fb17d0d8",
@@ -2315,8 +2323,8 @@
       "lastmod": "2026-11-26"
     },
     "/servers/docmd-io--docmd": {
-      "sig": "22675492e9c7c2c288fe16ed318c835f",
-      "lastmod": "2026-11-26"
+      "sig": "dbea54dae291cd6660a6809e3a772a0a",
+      "lastmod": "2026-12-10"
     },
     "/servers/docsagent--docsagent": {
       "sig": "cc0c0ff6fa8b8483d862d2c77e9b8e67",
@@ -2439,8 +2447,8 @@
       "lastmod": "2026-11-26"
     },
     "/servers/el4cteo--fast-anything": {
-      "sig": "5b040b5e4ff7dd39b4e407cd427a0b1b",
-      "lastmod": "2026-12-07"
+      "sig": "b1b9a1577dd693ce9c45697fffcf935e",
+      "lastmod": "2026-12-10"
     },
     "/servers/el4cteo--rust-blender-mcp": {
       "sig": "21b49aa5d2b7a75d4f8e13e31e3c2cec",
@@ -2499,8 +2507,8 @@
       "lastmod": "2026-11-26"
     },
     "/servers/engasnm111--lnwjud": {
-      "sig": "ee4371ccad8f37e1f9a0414b02cc592c",
-      "lastmod": "2026-11-30"
+      "sig": "c673d52fdb180a0e16ade2ad34ca8b2a",
+      "lastmod": "2026-12-10"
     },
     "/servers/enuno--unifi-mcp-server": {
       "sig": "54b3dac48a00b6571bc8996a93b557e3",
@@ -2927,8 +2935,8 @@
       "lastmod": "2026-11-26"
     },
     "/servers/gentleman-programming--engram": {
-      "sig": "0818a36f4593d0b10566a9e7249a9cf0",
-      "lastmod": "2026-11-26"
+      "sig": "9cd63e2ba6549d50cb4dad40dc62bd6e",
+      "lastmod": "2026-12-10"
     },
     "/servers/gentleman-programming--gentle-ai": {
       "sig": "7b1f5caa16111c243b5d78e3006e7559",
@@ -3029,6 +3037,10 @@
     "/servers/glidea--zenfeed": {
       "sig": "0b0e369314f32330ce1688ebb2b0d87b",
       "lastmod": "2026-11-26"
+    },
+    "/servers/glincker--levelrail": {
+      "sig": "033632862d0a3b695f5c86a0efa6dba6",
+      "lastmod": "2026-12-10"
     },
     "/servers/glincker--thesvg": {
       "sig": "28b1f47a6279765da15896b8ad7c0018",
@@ -3423,8 +3435,8 @@
       "lastmod": "2026-11-26"
     },
     "/servers/horace-maxwell--horosa-skill": {
-      "sig": "1f8aa7fda84172303061b821536c63bc",
-      "lastmod": "2026-12-02"
+      "sig": "5c75a32578fe4767efc0a5c965b382a6",
+      "lastmod": "2026-12-10"
     },
     "/servers/hotpath-rs--hotpath": {
       "sig": "617c6d0772a6794b60beaf47a136c56b",
@@ -3486,10 +3498,6 @@
       "sig": "db4c302a833015bc85ad574049791e94",
       "lastmod": "2026-12-08"
     },
-    "/servers/ibm--assetopsbench": {
-      "sig": "4d3b7be1b2e2b003ea2a30882219b002",
-      "lastmod": "2026-11-26"
-    },
     "/servers/ibm--mcp": {
       "sig": "08f296d7f07cf5b13030c9c175ec3a65",
       "lastmod": "2026-11-26"
@@ -3498,9 +3506,17 @@
       "sig": "a1edd781a89446850c36e2819a2dbc52",
       "lastmod": "2026-11-26"
     },
+    "/servers/ibm-opensource--assetopsbench": {
+      "sig": "c7ab98de4de5141b89c6edce2189a965",
+      "lastmod": "2026-12-10"
+    },
     "/servers/icebird1998--drawio-scientific-illustrator": {
       "sig": "f6efa1e887b4dd483df1d1bdb0b03033",
       "lastmod": "2026-11-26"
+    },
+    "/servers/ichikuruma22-star--agent-hub": {
+      "sig": "c6c518bb2f440fcfa8d58babe498a738",
+      "lastmod": "2026-12-10"
     },
     "/servers/icip-cas--pptagent": {
       "sig": "e17b91a3fec65b1ba702ca8b5a66ad78",
@@ -3547,8 +3563,8 @@
       "lastmod": "2026-12-04"
     },
     "/servers/im-xiangda-li--proxmoxmcp-plus": {
-      "sig": "4406cd3e298c6d019afb36e9d2be3e2c",
-      "lastmod": "2026-11-26"
+      "sig": "c9b71f721cdc8586f86b3fd6afaf97f2",
+      "lastmod": "2026-12-10"
     },
     "/servers/imhuso--cunzhi": {
       "sig": "b616c0ac0fcfb4077ad2b0eb1172eb95",
@@ -3575,8 +3591,8 @@
       "lastmod": "2026-11-26"
     },
     "/servers/initmax--zabbix-mcp-server": {
-      "sig": "76ef72fd194dc404534d2b561c19ca83",
-      "lastmod": "2026-11-26"
+      "sig": "66b6c5effdc815fd0c6cff005ca60aff",
+      "lastmod": "2026-12-10"
     },
     "/servers/ink-q--agy-fast": {
       "sig": "8360d75352327f50789ab2712d7148d1",
@@ -3947,8 +3963,8 @@
       "lastmod": "2026-11-26"
     },
     "/servers/jub0t--concat": {
-      "sig": "31c89dfdf70cfa05a41d44e3950e7a90",
-      "lastmod": "2026-12-04"
+      "sig": "5500f817b9831bd065e2ac56348779f2",
+      "lastmod": "2026-12-10"
     },
     "/servers/juehang--vscode-mcp-server": {
       "sig": "58ee45c12eb4a0d2edb3851d95a1ddc9",
@@ -4242,10 +4258,6 @@
       "sig": "0cce6516d107772b533c57798259a4f8",
       "lastmod": "2026-11-26"
     },
-    "/servers/langfuse--mcp-server-langfuse": {
-      "sig": "93221b53e9bb2bf769aeef4616fa3077",
-      "lastmod": "2026-11-26"
-    },
     "/servers/langgenius--dify": {
       "sig": "e085bf08f99cf767bbd8045a57ed63d5",
       "lastmod": "2026-11-26"
@@ -4471,8 +4483,8 @@
       "lastmod": "2026-11-26"
     },
     "/servers/ltplus-ag--ifc-lite": {
-      "sig": "bcb2b622601b82346d337d9e18aebab6",
-      "lastmod": "2026-11-29"
+      "sig": "618972188a412ba2d2256bd477653d6c",
+      "lastmod": "2026-12-10"
     },
     "/servers/lucasastorian--llmwiki": {
       "sig": "7989b708428897b0bc4bd2d2a91bb774",
@@ -4847,8 +4859,8 @@
       "lastmod": "2026-11-26"
     },
     "/servers/mifsopo1--mifblender": {
-      "sig": "1ff893b134855f24dcdbc22d4345cc73",
-      "lastmod": "2026-12-09"
+      "sig": "7d5b3c8245deaf19b5ed33d1a5af7f42",
+      "lastmod": "2026-12-10"
     },
     "/servers/mightydillah--apple-doc-mcp": {
       "sig": "02067993e1a7cd41e2354a30aa247316",
@@ -5081,6 +5093,10 @@
     "/servers/mongodb-js--mongodb-mcp-server": {
       "sig": "f73eecea8bdc2b344fae30b9da2709ed",
       "lastmod": "2026-11-26"
+    },
+    "/servers/monoscope-tech--monoscope": {
+      "sig": "a4f086ff7bd40967233248426b95b9e2",
+      "lastmod": "2026-12-10"
     },
     "/servers/montevive--penpot-mcp": {
       "sig": "f48dae13de72b4eda0f7145e7aad95cc",
@@ -5342,6 +5358,10 @@
       "sig": "a974223ae1c6a68f4e090f0b72ab311a",
       "lastmod": "2026-11-26"
     },
+    "/servers/nimbleway--webrouter": {
+      "sig": "c96d664a74484225c2ef7e49dc55a1ef",
+      "lastmod": "2026-12-10"
+    },
     "/servers/nirdiamant--agents-towards-production": {
       "sig": "b5de21d8c14884bd64095a74646d0f26",
       "lastmod": "2026-11-26"
@@ -5351,16 +5371,16 @@
       "lastmod": "2026-11-26"
     },
     "/servers/nirholas--cryptocurrency.cv": {
-      "sig": "220d43b3f6f1293f0c95bee8724a8e83",
-      "lastmod": "2026-11-26"
+      "sig": "f8a3aad51962d7bc606003924215a750",
+      "lastmod": "2026-12-10"
     },
     "/servers/nirholas--three.ws": {
-      "sig": "a4babf6a60bdac7f2a08605a96ce8216",
-      "lastmod": "2026-11-26"
+      "sig": "c1cb5e6b08afe15ab9a0e2f279493fc2",
+      "lastmod": "2026-12-10"
     },
     "/servers/nirholas--xactions": {
-      "sig": "3c6c8b0eb161ac4514873089edce2240",
-      "lastmod": "2026-11-26"
+      "sig": "ceeb037755df55058f30750d69665da2",
+      "lastmod": "2026-12-10"
     },
     "/servers/nitrocloudofficial--nitrostack": {
       "sig": "3f055b234864b32aebd26eed323889a0",
@@ -5643,8 +5663,8 @@
       "lastmod": "2026-11-26"
     },
     "/servers/oraios--serena": {
-      "sig": "7c4e7f206bd55fe36b69e386d3174801",
-      "lastmod": "2026-11-26"
+      "sig": "72c37e34b7d8a2bb02e77de5989f45cf",
+      "lastmod": "2026-12-10"
     },
     "/servers/orchis-ai-llc--konnect-eda": {
       "sig": "8f0c69a5cbb8f741600b7d94989bc426",
@@ -5743,8 +5763,8 @@
       "lastmod": "2026-11-26"
     },
     "/servers/pardnchiu--agenvoy": {
-      "sig": "a2214d1aed7ea42aa67a5b99b42cb7db",
-      "lastmod": "2026-11-26"
+      "sig": "21234a69f525e22d72afe8efd92a8e38",
+      "lastmod": "2026-12-10"
     },
     "/servers/pascalorg--editor": {
       "sig": "d9f302e6ec6299ab6a6e39be1b5140f6",
@@ -6163,8 +6183,8 @@
       "lastmod": "2026-11-26"
     },
     "/servers/repowise-dev--repowise": {
-      "sig": "eef548af449b0458692c915bf637db53",
-      "lastmod": "2026-11-26"
+      "sig": "458ce084cc3e9634c2e618779b3a59ba",
+      "lastmod": "2026-12-10"
     },
     "/servers/resend--resend-mcp": {
       "sig": "0c7d55bb5b1bfd167251ecf9ffca9410",
@@ -6475,16 +6495,16 @@
       "lastmod": "2026-11-26"
     },
     "/servers/scumble-app--scumble": {
-      "sig": "2b91b78a586abd3bef395c756e5a0fbf",
-      "lastmod": "2026-11-26"
+      "sig": "f7e294f3c87cfd4c09fcc4dd279234a6",
+      "lastmod": "2026-12-10"
     },
     "/servers/secretiveshell--mcp-bridge": {
       "sig": "b11d542dd14c3560bfba2c8da387bdb0",
       "lastmod": "2026-11-26"
     },
     "/servers/seleniumbase--seleniumbase": {
-      "sig": "c443541ea97c333de53b25ba1f02c904",
-      "lastmod": "2026-12-09"
+      "sig": "0ffcc5b8280fad1eeae42d9e33c47ff6",
+      "lastmod": "2026-12-10"
     },
     "/servers/semgrep--mcp": {
       "sig": "e20d1a994dec7c08dd5931a47650a2d2",
@@ -6655,8 +6675,8 @@
       "lastmod": "2026-11-26"
     },
     "/servers/slothflowlabs--duckle": {
-      "sig": "d7ffe342e4d890428df43c6ca21aa59d",
-      "lastmod": "2026-11-26"
+      "sig": "2ab595cf9424aa47c0a8af07f7f99b43",
+      "lastmod": "2026-12-10"
     },
     "/servers/slow-stack--mneme": {
       "sig": "3d5ff75e02fb85cd433789d9511d082f",
@@ -7091,8 +7111,8 @@
       "lastmod": "2026-11-26"
     },
     "/servers/tensorblock--awesome-mcp-servers": {
-      "sig": "7b41150aff2c297aa3513a036b75e5e0",
-      "lastmod": "2026-11-26"
+      "sig": "4fe83c90511f0e7c4da145791036efe4",
+      "lastmod": "2026-12-10"
     },
     "/servers/tevonsb--homeassistant-mcp": {
       "sig": "5b1eac0ecd4ea78efd2db94947bd760e",
@@ -7919,8 +7939,8 @@
       "lastmod": "2026-11-26"
     },
     "/servers/xytom--coding-tools-mcp": {
-      "sig": "8e815ee9043f3069b44c761af2200260",
-      "lastmod": "2026-11-26"
+      "sig": "ccbb151da189dc3f3d9fc38af36efe12",
+      "lastmod": "2026-12-10"
     },
     "/servers/yamadashy--repomix": {
       "sig": "37a14e2db4d30e6566a42bdf2cdb8740",
@@ -8211,56 +8231,56 @@
       "lastmod": "2026-11-26"
     },
     "/topics": {
-      "sig": "8e35373e30b2258a8131895e82748f8a",
-      "lastmod": "2026-12-09"
+      "sig": "3a17749c46b650516022e298c21292e0",
+      "lastmod": "2026-12-10"
     },
     "/topics/agent-memory": {
       "sig": "bc3295a4723dfdf5b46776bc886e8fcd",
       "lastmod": "2026-12-07"
     },
     "/topics/anthropic": {
-      "sig": "3ca6fb50e2ffad7dc3fa49ea332ab31e",
-      "lastmod": "2026-12-09"
+      "sig": "8c525869117b8cdc11bc63aa10997d52",
+      "lastmod": "2026-12-10"
     },
     "/topics/chatbot": {
       "sig": "0297f786ab7d8e2506522f783e32cbe8",
       "lastmod": "2026-12-07"
     },
     "/topics/chatgpt": {
-      "sig": "d85af83de4dda334014afe6eeb2ba075",
-      "lastmod": "2026-12-08"
+      "sig": "2cf13f2ddfd1ebe1d72aad35ad44f534",
+      "lastmod": "2026-12-10"
     },
     "/topics/claude": {
-      "sig": "e55749fe5cfbe0f7c5972ba61a6ddbf0",
-      "lastmod": "2026-12-09"
+      "sig": "d61b794c0a2631a16475746dd8183da9",
+      "lastmod": "2026-12-10"
     },
     "/topics/claude-code": {
-      "sig": "842eafb66cc1e7a4c8b3a5bcd912ef80",
-      "lastmod": "2026-12-09"
+      "sig": "368d7e51c036d82fdfcab6f005bdae95",
+      "lastmod": "2026-12-10"
     },
     "/topics/claude-desktop": {
       "sig": "8bac76fa308669c2645b737d87c8a1de",
       "lastmod": "2026-12-04"
     },
     "/topics/cli": {
-      "sig": "c5e145613246c8582d084cac22e68ff0",
-      "lastmod": "2026-12-08"
+      "sig": "65b03860959fbcf07db4855970254c08",
+      "lastmod": "2026-12-10"
     },
     "/topics/codex": {
-      "sig": "09a9205e4ff93518a6bd5820f811d74f",
-      "lastmod": "2026-12-08"
+      "sig": "aa9064fdfdbe8eb825579492f9be8b43",
+      "lastmod": "2026-12-10"
     },
     "/topics/context-engineering": {
-      "sig": "436919e16c83f003f0d1558af86bc29d",
-      "lastmod": "2026-12-09"
+      "sig": "5e729cc5168800a7da3f3f9c8cb63a89",
+      "lastmod": "2026-12-10"
     },
     "/topics/copilot": {
-      "sig": "4dccdf3e1d6e23ec6bb59ac31e7a3465",
-      "lastmod": "2026-12-07"
+      "sig": "73ebf9e750d7ca740c92a0acf2d264b4",
+      "lastmod": "2026-12-10"
     },
     "/topics/cursor": {
-      "sig": "2f3497f7e8c4dce1f118b0784166c410",
-      "lastmod": "2026-12-08"
+      "sig": "7a461f31f0d5f827ab79b1a89b3c076e",
+      "lastmod": "2026-12-10"
     },
     "/topics/deepseek": {
       "sig": "cd7b23bcad96f8cb35ce3e88d48483f1",
@@ -8271,24 +8291,24 @@
       "lastmod": "2026-12-08"
     },
     "/topics/docker": {
-      "sig": "fab368cf28e20d2c84a3f3d29816ce2b",
-      "lastmod": "2026-12-09"
+      "sig": "713b329603fc52dc49801c34f0a6d97f",
+      "lastmod": "2026-12-10"
     },
     "/topics/electron": {
       "sig": "8634b6dcca9047e6f5fcfef9127b21d3",
       "lastmod": "2026-12-08"
     },
     "/topics/gemini": {
-      "sig": "eeba1c4ac4bb99e72e9d8df44aeb6def",
-      "lastmod": "2026-12-09"
+      "sig": "e974264ffc3012749c7f3f587f264c76",
+      "lastmod": "2026-12-10"
     },
     "/topics/gemini-cli": {
-      "sig": "0d90bbec2c832132dc04ce8427a5a582",
-      "lastmod": "2026-12-07"
+      "sig": "3af1eb72914a16fc04df11da1f8495ac",
+      "lastmod": "2026-12-10"
     },
     "/topics/golang": {
-      "sig": "da51b9d8d37bf8fb704f97ecb178e2ca",
-      "lastmod": "2026-12-09"
+      "sig": "f9401ffe51967f733e6fb14aab1837d5",
+      "lastmod": "2026-12-10"
     },
     "/topics/java": {
       "sig": "bd577dd635c3cc882b09ebe47c2bc1f0",
@@ -8299,48 +8319,48 @@
       "lastmod": "2026-12-06"
     },
     "/topics/kubernetes": {
-      "sig": "d2f6ec0fe24232545e09ff6776bc3891",
-      "lastmod": "2026-12-09"
+      "sig": "9cd6426daba3a387f6298705d56e8eb6",
+      "lastmod": "2026-12-10"
     },
     "/topics/langchain": {
       "sig": "b519c5ba75227afa3bc021bf91482dbc",
       "lastmod": "2026-12-05"
     },
     "/topics/local-first": {
-      "sig": "a0c336abdfcae598d55edddd99cd10fe",
-      "lastmod": "2026-12-08"
+      "sig": "3959f444124f89e6febcc5743866a70d",
+      "lastmod": "2026-12-10"
     },
     "/topics/macos": {
       "sig": "e3b68b52f969d6fd972b6e047da0b957",
       "lastmod": "2026-12-06"
     },
     "/topics/nextjs": {
-      "sig": "fb9aabc28e9e537f3f61870d85a7536b",
-      "lastmod": "2026-12-04"
+      "sig": "fbcbff130be7fcd8a448f5d61ca01e06",
+      "lastmod": "2026-12-10"
     },
     "/topics/nodejs": {
-      "sig": "ed961699ed86a424aea7407f220058b7",
-      "lastmod": "2026-12-08"
+      "sig": "55331090b45b77c4fbb51defddd49607",
+      "lastmod": "2026-12-10"
     },
     "/topics/ollama": {
-      "sig": "8019133957e9096edea33d56d17522fe",
-      "lastmod": "2026-12-09"
+      "sig": "40906e09948845062a7230d45c2cd7b1",
+      "lastmod": "2026-12-10"
     },
     "/topics/openai": {
       "sig": "31ae1956d18bc9d29070226fd23b0311",
       "lastmod": "2026-12-09"
     },
     "/topics/openapi": {
-      "sig": "76116873472b91fe7351f185c07765a9",
-      "lastmod": "2026-12-08"
+      "sig": "8f2d5577cf7a705a7343da2ec505bb93",
+      "lastmod": "2026-12-10"
     },
     "/topics/openclaw": {
       "sig": "89b9038597072bf55a9093fb1ec4df0c",
       "lastmod": "2026-12-07"
     },
     "/topics/opencode": {
-      "sig": "4775e94ff53ede015f75a74c581cd8ca",
-      "lastmod": "2026-12-07"
+      "sig": "051554af49a5c366c11e28f3d53e1ea8",
+      "lastmod": "2026-12-10"
     },
     "/topics/postgresql": {
       "sig": "2ce12402efd694b4477472ecffc0d98d",
@@ -8351,8 +8371,8 @@
       "lastmod": "2026-12-06"
     },
     "/topics/python": {
-      "sig": "71c73d10cf7dd2d3c1a530e1cc1ae938",
-      "lastmod": "2026-12-09"
+      "sig": "8cae72a4283814317b26104a73f49e11",
+      "lastmod": "2026-12-10"
     },
     "/topics/rag": {
       "sig": "2b259a45d44994fbc254c6cbad469bd2",
@@ -8363,40 +8383,40 @@
       "lastmod": "2026-12-09"
     },
     "/topics/rust": {
-      "sig": "89bacf69bd5960ab7720c657c57bd5f8",
-      "lastmod": "2026-12-09"
+      "sig": "bea5add192dd1c27cf371314b0986071",
+      "lastmod": "2026-12-10"
     },
     "/topics/self-hosted": {
-      "sig": "b4d12e755406573bb33b38238de19a00",
-      "lastmod": "2026-12-09"
+      "sig": "a1e56c03fdb774f45390b4a344796566",
+      "lastmod": "2026-12-10"
     },
     "/topics/semantic-search": {
-      "sig": "2a6f26261cff44adc058becee5b575b4",
-      "lastmod": "2026-12-08"
+      "sig": "4e4e7d2407f788157a213084c1cba3ff",
+      "lastmod": "2026-12-10"
     },
     "/topics/skills": {
       "sig": "12677a3f5409c6d89265b450fdde1701",
       "lastmod": "2026-12-09"
     },
     "/topics/sqlite": {
-      "sig": "f9c727c41e09bb854705e16fdd2604c8",
-      "lastmod": "2026-12-09"
+      "sig": "6a9e114406f0cad457a914e6b97f5f19",
+      "lastmod": "2026-12-10"
     },
     "/topics/typescript": {
-      "sig": "c29e808568412490013f98d7f173a39c",
-      "lastmod": "2026-12-09"
+      "sig": "1672e76c0f0781418cda82e8189ed066",
+      "lastmod": "2026-12-10"
     },
     "/topics/vibe-coding": {
-      "sig": "8f319f67b8261aac8f0a6e66fa28838f",
-      "lastmod": "2026-12-05"
+      "sig": "de84a706854e94f652ae719d6734e451",
+      "lastmod": "2026-12-10"
     },
     "/topics/windows": {
-      "sig": "d500e4c883f06912e405b22dd2d8c96d",
-      "lastmod": "2026-12-09"
+      "sig": "be42ac125fc7bf0dd5cf69eece463c2f",
+      "lastmod": "2026-12-10"
     },
     "/topics/windsurf": {
-      "sig": "918780337dc3bf0f806361d8a3667380",
-      "lastmod": "2026-12-06"
+      "sig": "a5ac890115d6e275c562a3f0ed8b6f92",
+      "lastmod": "2026-12-10"
     },
     "/topics/workflow-automation": {
       "sig": "979371ede410a1f56ea94783ac9e50fe",
