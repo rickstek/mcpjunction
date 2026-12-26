@@ -64,6 +64,9 @@ TOKEN = os.environ.get("GITHUB_TOKEN", "").strip()
 PAGES_PER_QUERY = int(os.environ.get("PAGES_PER_QUERY", "4"))
 SLEEP = float(os.environ.get("REQUEST_SLEEP", "2.5" if TOKEN else "7.0"))
 MIN_STARS = int(os.environ.get("MIN_STARS", "2"))
+# Hold back brand-new repositories whose stars look bought (see is_star_spam).
+SPAM_MAX_AGE_DAYS = int(os.environ.get("SPAM_MAX_AGE_DAYS", "7"))
+SPAM_MIN_STARS = int(os.environ.get("SPAM_MIN_STARS", "50"))
 # How many times to re-request a search page GitHub flags incomplete_results.
 SEARCH_RETRIES = int(os.environ.get("SEARCH_RETRIES", "4"))
 
@@ -510,6 +513,27 @@ def search_page(url, page):
     return best
 
 
+def is_star_spam(repo, now=None):
+    """True for a days-old repository with many stars and not one fork.
+
+    On 2026-12-21 a batch of 198 repositories, all created that morning with
+    about 348 stars and zero forks each, entered through topic:mcp-server and
+    was published here. Every one was gone from GitHub by the next day, and the
+    collapse guard then (correctly) refused each nightly run from 2026-12-22,
+    so the site stopped updating with the spam still on it.
+
+    This only delays: a genuine project is listed as soon as someone forks it
+    or it passes SPAM_MAX_AGE_DAYS. Repositories already listed are not affected.
+    """
+    if repo.get("forks_count", 0) or repo.get("stargazers_count", 0) < SPAM_MIN_STARS:
+        return False
+    try:
+        created = datetime.fromisoformat((repo.get("created_at") or "").replace("Z", "+00:00"))
+    except ValueError:
+        return False
+    return ((now or datetime.now(timezone.utc)) - created).days < SPAM_MAX_AGE_DAYS
+
+
 def fetch_all():
     found = {}
     for q in QUERIES:
@@ -739,6 +763,15 @@ def main():
     print(f"auth: {'token' if TOKEN else 'UNAUTHENTICATED (slow, capped)'}")
     repos = fetch_all()
     print(f"\nunique repos matched: {len(repos)}")
+
+    listed = {e["id"] for e in previous}
+    held = [fn for fn, r in repos.items()
+            if fn.lower().replace("/", "--") not in listed and is_star_spam(r)]
+    for fn in held:
+        del repos[fn]
+    if held:
+        print(f"held back {len(held)} new repo(s) with many stars, no forks and under "
+              f"{SPAM_MAX_AGE_DAYS} days old: {', '.join(held[:8])}")
 
     entries = merge([normalize(r) for r in repos.values()], previous,
                     lookup=lambda ents: vanished.resolve(ents, TOKEN, USER_AGENT))
